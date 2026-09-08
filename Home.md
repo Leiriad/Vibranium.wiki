@@ -27,4 +27,9 @@ Vibranium runs seamlessly across both major mod loaders for Minecraft 1.21.1:
 | **Fabric** | Fabric Loader, Fabric API, Architectury API, Cloth Confid
 | **NeoForge** | NeoForge Loader, Architectury API, Cloth Config
 
+
+Compatible items recipes with :
+- Tough As Nails 
+- Homeostatic
+
 *Note: All core logic, blocks, and items are unified across platforms using the Architectury abstraction framework.*
