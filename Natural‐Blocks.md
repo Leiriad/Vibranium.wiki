@@ -1,4 +1,3 @@
-# Natural Blocks
 
 Natural blocks encompass all raw minerals, ground types, vegetation, and flora generated throughout the environment before processing or refining.
 
