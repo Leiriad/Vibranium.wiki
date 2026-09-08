@@ -1,4 +1,3 @@
-# Welcome to the Vibranium Mod Wiki
 
 Welcome to the official documentation for **Vibranium**, a Minecraft mod designed using **Architectury API** for both **Fabric** and **NeoForge**.
 
