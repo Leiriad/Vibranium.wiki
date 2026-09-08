@@ -10,6 +10,9 @@ Vibranium introduces a complete ecosystem of extraterrestrial ores, industrial p
 **[Natural Blocks](Natural-Blocks)**
 Overview of natural world generation, raw Vibranium ores, deepslate variants, and environmental blocks.
 
+**[Building Blocks, Glass & Storage](https://github.com/Leiriad/Vibranium/wiki/Building-Blocks,-Glass-&-Storage)**
+Creative block list for building and decoration.
+
 **[Industrial Blocks](Industrial-Blocks)**
 Guide to refined Vibranium blocks, machinery, energy storage, and functional capacitors.
 
