@@ -1,5 +1,3 @@
-# Configuration & Meteorite Generation
-
 The **Vibranium** mod features a custom generation system that places Vibranium meteorites across the **Overworld** and **The End**. Placement density, spacing, structure weights, and generation mechanics are completely configurable via Cloth Config or directly in JSON configuration files.
 
 ---
