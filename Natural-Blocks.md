@@ -5,15 +5,13 @@ Natural blocks encompass all raw minerals, ground types, vegetation, and flora g
 
 ## 🪨 Ores, Earth & Clay
 
-| Block Name | Registry ID | Creative Tab |
-| :--- | :--- | :--- |
-| **Vibranium Ore** | `vibranium:vibranium_ore` | Natural Blocks, Vibranium Tab |
-| **Vibranium Dirt** | `vibranium:vibranium_dirt` | Natural Blocks, Vibranium Tab |
-| **Vibranium Grass Block** | `vibranium:vibranium_grass_block` | Natural Blocks, Vibranium Tab |
-| **Vibranium Path** | `vibranium:vibranium_path` | Vibranium Tab |
-| **Vibranium Farmland** | `vibranium:vibranium_farmland` | Vibranium Tab |
-| **Black Gravel** | `vibranium:black_gravel` | Natural Blocks, Vibranium Tab |
-| **Black Clay** | `vibranium:black_clay` | Natural Blocks, Vibranium Tab |
+* **Vibranium Ore** (`vibranium:vibranium_ore`)
+* **Vibranium Dirt** (`vibranium:vibranium_dirt`) 
+* **Vibranium Grass Block** (`vibranium:vibranium_grass_block`)
+* **Vibranium Path** (`vibranium:vibranium_path`)
+* **Vibranium Farmland** |(`vibranium:vibranium_farmland`) 
+* **Black Gravel** (`vibranium:black_gravel`) 
+* **Black Clay** (`vibranium:black_clay`) 
 
 ---
 
