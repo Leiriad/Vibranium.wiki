@@ -1,4 +1,3 @@
-# Items & Gear
 
 This page lists all crafting ingredients, food and drink items, combat equipment, and tools registered in the mod.
 
