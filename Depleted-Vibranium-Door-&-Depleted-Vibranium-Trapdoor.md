@@ -1,6 +1,6 @@
 **Depleted Vibranium Door** and **Depleted Vibranium Trapdoor** are heavy, fortified metallic barriers. Stripped of volatile kinetic energy, they provide reinforced physical protection and sound-proofing capabilities for secure installations.
 
-<img width="891" height="891" alt="2026-09-12_15 16 23" src="https://github.com/user-attachments/assets/a366fee5-26d6-4ad1-bd5b-c7e98e89fb13" />
+<img width="200" height="200" alt="2026-09-12_15 16 23" src="https://github.com/user-attachments/assets/a366fee5-26d6-4ad1-bd5b-c7e98e89fb13" />
 
 ---
 
