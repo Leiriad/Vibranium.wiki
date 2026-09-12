@@ -15,6 +15,8 @@
 ### Bone Meal
 Applying **Bone Meal** to Purple Short Grass causes it to grow into **Purple Tall Grass**.
 
+---
+
 ## Block Data
 
 | Block | Purple Short Grass | Purple Tall Grass |
