@@ -25,6 +25,8 @@ Falling or jumping onto Vibranium Farmland from a sufficient height by a player 
 ### Enhanced Crop Growth
 Due to the trace vibranium contained within the soil, Vibranium Farmland actively applies a continuous fertilizing effect on crops growing above it, causing them to reach maturity significantly faster than on standard farmland.
 
+---
+
 ## Block Data
 
 | Block | Vibranium Farmland |
