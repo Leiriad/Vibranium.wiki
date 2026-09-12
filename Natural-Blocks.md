@@ -23,19 +23,13 @@ Natural blocks encompass all raw minerals, ground types, vegetation, and flora g
 * **Purple Tall Grass** (`vibranium:purple_tall_grass`)
 * **Purple Moss Block** (`vibranium:purple_moss_block`)
 * **Purple Moss Carpet** (`vibranium:purple_moss_carpet`)
+* **Big Purple Dripleaf** (`vibranium:big_purple_dripleaf`) & **Stem** (`vibranium:big_purple_dripleaf_stem`)
+* **Small Purple Dripleaf** (`vibranium:small_purple_dripleaf`)
 
 ### Purple Azalea
-The purple azalea ecosystem includes multiple color variants:
-* **Purple Azalea Leaves**: Violet (`vibranium:purple_azalea_leaves_violet`), Dark Blue (`vibranium:purple_azalea_leaves_dark_blue`), Cyan (`vibranium:purple_azalea_leaves_cyan`)
-* **Flowering Purple Azalea Leaves**: Violet, Dark Blue, Cyan variants
-* **Bushes & Potted Variants**:
   * **Purple Azalea** (`vibranium:purple_azalea`)
   * **Flowering Purple Azalea** (`vibranium:flowering_purple_azalea`)
-  * **Potted Purple Azalea Bush** (`vibranium:potted_purple_azalea_bush`)
-  * **Potted Flowering Purple Azalea Bush** (`vibranium:potted_flowering_purple_azalea_bush`)
 
 ### Vines
 * **Purple Cave Vines** (`vibranium:purple_cave_vines`) & **Plant** (`vibranium:purple_cave_vines_plant`)
 * **Purple Vine** (`vibranium:purple_vine`)
-* **Big Purple Dripleaf** (`vibranium:big_purple_dripleaf`) & **Stem** (`vibranium:big_purple_dripleaf_stem`)
-* **Small Purple Dripleaf** (`vibranium:small_purple_dripleaf`)
