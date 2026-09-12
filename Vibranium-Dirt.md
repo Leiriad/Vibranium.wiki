@@ -20,11 +20,6 @@ Over time, when exposed to light and adjacent to a [**Vibranium Grass Block**](h
 Using a hoe on Vibranium Dirt converts it into [**Vibranium Farmland**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Farmland). Due to the active residual vibranium particles trapped inside the soil, crops planted on this farmland—or adjacent to Vibranium Dirt—experience accelerated growth through its ambient fertilizing effect.
 
 ---
-
-## Audio Properties
-
-Unlike vanilla dirt, Vibranium Dirt uses **Gravel** sound effects when walked on, placed, or broken.
-
 ## Block Data
 
 | Block | Vibranium Dirt |
