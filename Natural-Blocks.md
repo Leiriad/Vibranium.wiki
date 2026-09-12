@@ -17,7 +17,8 @@ Natural blocks encompass all raw minerals, ground types, vegetation, and flora g
 
 ## 🌿 Vegetation & Moss
 
-### Grasses & Moss
+### Flowers, Grasses & Moss
+* **Heart-Shaped Herb Flower** (`vibranium:heart_shaped_herb_flower`)
 * **Purple Short Grass** (`vibranium:purple_short_grass`)
 * **Purple Tall Grass** (`vibranium:purple_tall_grass`)
 * **Purple Moss Block** (`vibranium:purple_moss_block`)
@@ -34,10 +35,7 @@ The purple azalea ecosystem includes multiple color variants:
   * **Potted Flowering Purple Azalea Bush** (`vibranium:potted_flowering_purple_azalea_bush`)
 
 ### Vines
-
 * **Purple Cave Vines** (`vibranium:purple_cave_vines`) & **Plant** (`vibranium:purple_cave_vines_plant`)
 * **Purple Vine** (`vibranium:purple_vine`)
 * **Big Purple Dripleaf** (`vibranium:big_purple_dripleaf`) & **Stem** (`vibranium:big_purple_dripleaf_stem`)
 * **Small Purple Dripleaf** (`vibranium:small_purple_dripleaf`)
-* **Heart-Shaped Herb Flower** (`vibranium:heart_shaped_herb_flower`)
-* **Blue Glow Berries** (`vibranium:blue_glow_berries`) – Harvestable food component from cave vines.
