@@ -5,7 +5,7 @@
 ## Obtaining
 
 ### Generation
-Unlike standard moss found in Lush Caves, Purple Moss Blocks and Carpets generate exclusively in and around **Vibranium Meteorite** impact sites.
+Unlike standard moss found in Lush Caves, Purple Moss Blocks and Carpets generate exclusively in **Vibranium Meteorite**.
 
 ### Breaking
 * **Purple Moss Block:** Can be broken quickly with a **Hoe** or mined with any tool.
@@ -22,6 +22,8 @@ Applying **Bone Meal** to a Purple Moss Block causes it to spread to nearby dirt
 Two **Purple Moss Blocks** placed horizontally in a crafting grid yield three **Purple Moss Carpets**, matching standard carpet crafting recipes.
 
 ---
+
+## Block Data
 
 | Block | Purple Moss Block | Purple Moss Carpet |
 | :--- | :--- | :--- |
