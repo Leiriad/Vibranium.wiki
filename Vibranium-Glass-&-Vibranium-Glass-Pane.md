@@ -5,6 +5,9 @@
 ---
 
 ## Obtaining
+### Crafting & smelting
+<img width="400" height="400" alt="2026-09-11_19 19 44" src="https://github.com/user-attachments/assets/c16ab20e-107a-4b9d-9e59-3017659658fd" />
+<img width="400" height="400" alt="2026-09-11_19 19 47" src="https://github.com/user-attachments/assets/6fa44160-c259-43e0-b934-44d589025801" />
 
 ### Breaking
 Like vanilla glass, these blocks break instantly when mined without **Silk Touch**.
