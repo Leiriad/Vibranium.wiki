@@ -8,13 +8,13 @@ Vibranium introduces a complete ecosystem of extraterrestrial ores, industrial p
 ## 📑 Wiki Navigation
 **[Configuration](https://github.com/Leiriad/Vibranium/wiki/Configuration)**
 
-**[Natural Blocks](Natural-Blocks)**
+**[Natural Blocks](https://github.com/Leiriad/Vibranium/wiki/Natural-Blocks)**
 
 **[Building Blocks & Glass](https://github.com/Leiriad/Vibranium/wiki/Building-Blocks-&-Glass)**
 
-**[Industrial Blocks](Industrial-Blocks)**
+**[Industrial Blocks](https://github.com/Leiriad/Vibranium/wiki/Industrial-Blocks)**
 
-**[Items & Gear](Items)**
+**[Items & Gear](https://github.com/Leiriad/Vibranium/wiki/Items-&-Gears)**
 
 ---
 
