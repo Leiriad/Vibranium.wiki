@@ -28,5 +28,5 @@ Natural blocks encompass all raw minerals, ground types, vegetation, and flora g
   * **Flowering Purple Azalea** (`vibranium:flowering_purple_azalea`)
 
 ### Vines
-* **Purple Cave Vines** (`vibranium:purple_cave_vines`) & **Plant** (`vibranium:purple_cave_vines_plant`)
-* **Purple Vine** (`vibranium:purple_vine`)
+* **Purple Cave Vines** (`vibranium:purple_cave_vines`)
+* [**Purple Vine**](https://github.com/Leiriad/Vibranium/wiki/Purple-Vine)
