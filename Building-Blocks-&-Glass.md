@@ -10,4 +10,4 @@
 * [**Reinforced Vibranium Glass** & **Pane**](https://github.com/Leiriad/Vibranium/wiki/Reinforced-Vibranium-Glass-&-Reinforced-Vibranium-Glass-Pane)
 
 ### Black Bricks & Variant
-[Black Bricks & Variants](https://github.com/Leiriad/Vibranium/wiki/Black-Bricks-&-Variants)
+* [Black Bricks & Variants](https://github.com/Leiriad/Vibranium/wiki/Black-Bricks-&-Variants)
