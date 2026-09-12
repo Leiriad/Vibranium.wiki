@@ -31,6 +31,8 @@ When receiving sufficient light or when Bone Meal is applied:
 ### Farmland
 Using a hoe on Vibranium Grass Block converts it into [**Vibranium Farmland**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Farmland). Due to the active residual vibranium particles trapped inside the soil, crops planted on this farmland—or adjacent to Vibranium Dirt—experience accelerated growth through its ambient fertilizing effect.
 
+---
+
 ## Block Data
 
 | Block | Vibranium Grass Block |
