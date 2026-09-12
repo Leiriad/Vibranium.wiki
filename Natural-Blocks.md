@@ -10,7 +10,7 @@ Natural blocks encompass all raw minerals, ground types, vegetation, and flora g
 * [**Vibranium Grass Block**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Grass-Block)
 * [**Vibranium Path**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Path-Block)
 * [**Vibranium Farmland**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Farmland)
-* **Black Gravel** (`vibranium:black_gravel`) 
+* [**Black Gravel**](https://github.com/Leiriad/Vibranium/wiki/Black-Gravel)
 * **Black Clay** (`vibranium:black_clay`) 
 
 ---
