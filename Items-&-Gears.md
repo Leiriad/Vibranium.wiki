@@ -36,4 +36,4 @@ This page lists all crafting ingredients, food and drink items, combat equipment
 * **Vibranium Hoe** (`vibranium:vibranium_hoe`)
 
 ### Colored Electric Wires
-* **Colored Electric Wire Items** (`vibranium:<color>_electric_wire`) – Wire items dynamic for all 16 dye colors (`white`, `orange`, `magenta`, `light_blue`, `yellow`, `lime`, `pink`, `gray`, `light_gray`, `cyan`, `purple`, `blue`, `brown`, `green`, `red`, `black`).
+* **Colored Electric Wire Items** (`vibranium:<color>_electric_wire`)
