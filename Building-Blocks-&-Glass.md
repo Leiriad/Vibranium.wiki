@@ -1,10 +1,9 @@
 ### Vibranium & Depleted Vibranium Sets
 | Block Type | Charged / Pure Variant | Depleted Variant |
 | :--- | :--- | :--- |
-| **Metal Block** | `vibranium:vibranium_block` | `vibranium:depleted_vibranium_block` |
-| **Grate** | `vibranium:vibranium_grate` | `vibranium:depleted_vibranium_grate` |
-| **Door** | `vibranium:vibranium_door` | `vibranium:depleted_vibranium_door` |
-| **Trapdoor** | `vibranium:vibranium_trapdoor` | `vibranium:depleted_vibranium_trapdoor` |
+| **Metal Block** | [Vibranium Block](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Block) | `vibranium:depleted_vibranium_block` |
+| **Grate** | [Vibranium Grate](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Grate) | `vibranium:depleted_vibranium_grate` |
+| **Door & Trapdoor** | [Vibranium Door & Trapdoor](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Door-&-Vibranium-Trapdoor) | `vibranium:depleted_vibranium_door` |
 
 ### Glass & Reinforced Glass
 * **Vibranium Glass** (`vibranium:vibranium_glass`) & **Pane** (`vibranium:vibranium_glass_pane`)
