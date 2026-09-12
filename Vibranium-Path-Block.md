@@ -22,6 +22,8 @@ Vibranium Path cannot survive beneath opaque or solid blocks. If a block is plac
 ### Audio Properties
 Unlike vanilla dirt paths, walking on, placing, or breaking Vibranium Path produces **Gravel** sound effects.
 
+---
+
 ## Block Data
 
 | Block | Vibranium Path |
