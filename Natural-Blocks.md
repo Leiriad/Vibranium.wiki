@@ -5,8 +5,8 @@ Natural blocks encompass all raw minerals, ground types, vegetation, and flora g
 
 ## 🪨 Ores, Earth & Clay
 
-* [**Vibranium Ore**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Ore)(`vibranium:vibranium_ore`)
-* [**Vibranium Dirt**] (https://github.com/Leiriad/Vibranium/wiki/Vibranium-Dirt) 
+* [**Vibranium Ore**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Ore)
+* [**Vibranium Dirt**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Dirt) 
 * **Vibranium Grass Block** (`vibranium:vibranium_grass_block`)
 * **Vibranium Path** (`vibranium:vibranium_path`)
 * **Vibranium Farmland** |(`vibranium:vibranium_farmland`) 
