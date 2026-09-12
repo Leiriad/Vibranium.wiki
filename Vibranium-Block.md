@@ -7,7 +7,7 @@ The **Block of Vibranium** is a highly durable structural block capable of stori
 ## Obtaining
 
 ### Recipe
-<img width="862" height="862" alt="2026-09-11_19 20 41" src="https://github.com/user-attachments/assets/76459a3b-34b9-499f-9f9d-24a6f89e6f38" />
+<img width="400" height="400" alt="2026-09-11_19 20 41" src="https://github.com/user-attachments/assets/76459a3b-34b9-499f-9f9d-24a6f89e6f38" />
 
 ### Breaking
 A Block of Vibranium can only be mined with a **Pickaxe** of appropriate tier (diamond and above). Breaking a charged block drops a standard uncharged Block of Vibranium.
