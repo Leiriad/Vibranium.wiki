@@ -10,7 +10,7 @@ Vibranium introduces a complete ecosystem of extraterrestrial ores, industrial p
 
 **[Natural Blocks](Natural-Blocks)**
 
-**[Building Blocks, Glass & Storage](https://github.com/Leiriad/Vibranium/wiki/Building-Blocks,-Glass-&-Storage)**
+**[Building Blocks & Glass](https://github.com/Leiriad/Vibranium/wiki/Building-Blocks-&-Glass)**
 
 **[Industrial Blocks](Industrial-Blocks)**
 
