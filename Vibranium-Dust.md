@@ -32,5 +32,5 @@ Unlike vanilla dirt, Vibranium Dirt uses **Gravel** sound effects when walked on
 | **ID** | `vibranium:vibranium_dirt` |
 | **Hardness** | 0.5 |
 | **Blast Resistance** | 0.5 |
-| **Tool** | Shovel |
+| **Tool** | Shovel (silk touch) |
 | **Drops** | Vibranium Dirt |
