@@ -6,6 +6,10 @@ The **Depleted Vibranium Grate** is a highly durable, non-occluding structural b
 
 ## Obtaining
 
+### Recipe
+
+<img width="400" height="400" alt="2026-09-12_16 59 43" src="https://github.com/user-attachments/assets/44191b5b-e5af-4d07-be48-f68a235decd4" />
+
 ### Breaking
 Must be mined with a **Diamond Pickaxe** or above to be harvested.
 
