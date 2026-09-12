@@ -19,7 +19,7 @@ Vibranium Grass Block requires proper conditions to survive. It will decay and t
 
 ### Spreading Mechanism
 When illuminated by a light level of **9 or higher**, Vibranium Grass Block periodically attempts to spread during random ticks:
-* **Vibranium Dirt:** Converts surrounding Vibranium Dirt blocks into Vibranium Grass Blocks.
+* [**Vibranium Dirt:**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Dirt) Converts surrounding Vibranium Dirt blocks into Vibranium Grass Blocks.
 * **Vanilla Dirt & Grass:** Has a small (2%) chance to convert adjacent vanilla Dirt blocks directly into Vibranium Grass Blocks, or into vanilla Grass Blocks otherwise.
 
 ### Vegetation Spawning
