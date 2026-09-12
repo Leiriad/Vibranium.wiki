@@ -23,9 +23,8 @@ Natural blocks encompass all raw minerals, ground types, vegetation, and flora g
 * [**Purple Moss Block** & **Purple Moss Carpet**](https://github.com/Leiriad/Vibranium/wiki/Purple-Moss-Block-&-Purple-Moss-Carpet)
 * [**Big Purple Dripleaf** & **Small Purple Dripleaf**](https://github.com/Leiriad/Vibranium/wiki/Big-Purple-Dripleaf-&-Small-Purple-Dripleaf)
 
-### Purple Azalea
-  * **Purple Azalea** (`vibranium:purple_azalea`)
-  * **Flowering Purple Azalea** (`vibranium:flowering_purple_azalea`)
+### Trees
+  * [**Purple Azalea** & **Flowering Purple Azalea**](https://github.com/Leiriad/Vibranium/wiki/Purple-Azalea-&-Flowering-Purple-Azalea)
 
 ### Vines
 * **Purple Cave Vines** (`vibranium:purple_cave_vines`)
