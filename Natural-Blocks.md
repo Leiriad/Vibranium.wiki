@@ -33,9 +33,7 @@ The purple azalea ecosystem includes multiple color variants:
   * **Potted Purple Azalea Bush** (`vibranium:potted_purple_azalea_bush`)
   * **Potted Flowering Purple Azalea Bush** (`vibranium:potted_flowering_purple_azalea_bush`)
 
----
-
-## 🍇 Cave Flora & Vines
+### 🍇 Vines
 
 * **Purple Cave Vines** (`vibranium:purple_cave_vines`) & **Plant** (`vibranium:purple_cave_vines_plant`)
 * **Purple Vine** (`vibranium:purple_vine`)
