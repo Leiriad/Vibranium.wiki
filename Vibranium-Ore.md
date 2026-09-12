@@ -1,5 +1,13 @@
 <img width="200" height="200" alt="2026-09-12_10 50 58" src="https://github.com/user-attachments/assets/96212f00-6b32-4e77-b8c8-4bba09976913" />
 
+| Block | Vibranium Ore |
+| :--- | :--- |
+| **ID** | vibranium_ore |
+| **Hardness** | 50 |
+| **Blast Resistance** | 1,200 |
+| **Tool** | Diamond Pickaxe (or better)|
+| **Drops** | Vibranium Dust |
+
 **Vibranium Ore** is an extremely durable mineral block that drops **Vibranium Dust** when mined with a Diamond Pickaxe or better. It possesses unique physical properties, including light emission, directional orientation, and ambient particle effects.
 
 ---
@@ -7,13 +15,6 @@
 ## Obtaining
 
 Vibranium Ore can only be mined with a **Diamond Pickaxe** or higher (e.g., Netherite Pickaxe). Mining it with any other tool or with an improper tool tier will result in no drops.
-
-| Block | Vibranium Ore |
-| :--- | :--- |
-| **Hardness** | 50 |
-| **Blast Resistance** | 1,200 |
-| **Tool** | Diamond Pickaxe (or better)|
-| **Drops** | Vibranium Dust |
 
 ---
 
