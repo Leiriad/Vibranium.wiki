@@ -32,6 +32,8 @@ The plant develops across three age stages: **Sprout**, **Bud**, and **Flower**.
 ### Consumption (Raw Item)
 When harvested and consumed directly as food, the **Heart-Shaped Herb** found when breaking the flower provides minimal sustenance and inflicts severe toxicity.
 
+---
+
 ## Block Data
 
 | Block / Item | Heart-Shaped Herb Flower |
