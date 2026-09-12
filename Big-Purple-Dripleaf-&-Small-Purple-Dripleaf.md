@@ -15,6 +15,8 @@ Purple Dripleafs do not spawn naturally in standard lush caves. They only genera
 * **Small Purple Dripleaf:** Serves as a decorative underwater or land plant that can be grown using Bone Meal into Big Purple Dripleaf.
 * **Big Purple Dripleaf:** Functions identically to vanilla big dripleafs, offering a temporary platform. When stepped on by a entity, the leaf tilts down under weight after a short delay, dropping the entity before slowly recovering.
 
+---
+
 ## Block Data
 
 | Block | Small Purple Dripleaf | Big Purple Dripleaf |
