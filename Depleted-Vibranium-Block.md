@@ -6,6 +6,10 @@ The **Depleted Vibranium Block** is an extremely dense, pitch-black structural b
 
 ## Obtaining
 
+### Recipe
+
+<img width="400" height="400" alt="2026-09-12_16 59 34" src="https://github.com/user-attachments/assets/b487876d-18cc-4cb5-be08-b835e6bedcfa" />
+
 ### Breaking
 A Depleted Vibranium Block requires a **Diamond Pickaxe** to be mined.
 
