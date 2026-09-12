@@ -23,7 +23,7 @@ Unlike standard vanilla ores, Vibranium Ore utilizes directional facing properti
 
 | Block | Vibranium Ore |
 | :--- | :--- |
-| **ID** | vibranium_ore |
+| **ID** | vibranium:vibranium_ore |
 | **Hardness** | 50 |
 | **Blast Resistance** | 1,200 |
 | **Tool** | Diamond Pickaxe (or better)|
