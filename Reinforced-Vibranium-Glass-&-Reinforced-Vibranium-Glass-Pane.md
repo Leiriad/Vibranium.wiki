@@ -6,6 +6,10 @@
 
 ## Obtaining
 
+### Recipes
+<img width="400" height="400" alt="2026-09-12_16 54 02" src="https://github.com/user-attachments/assets/2123fde9-7a2c-4c14-896f-573440e34353" />
+<img width="400" height="400" alt="2026-09-11_19 19 49" src="https://github.com/user-attachments/assets/17e013ba-7620-40a4-9ff8-71ad8dd11438" />
+
 ### Breaking
 Both variants require a **Pickaxe** of diamond tier and above. Breaking them without a pickaxe yields no drops.
 
