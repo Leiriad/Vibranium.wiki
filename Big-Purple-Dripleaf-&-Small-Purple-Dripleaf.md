@@ -1,5 +1,7 @@
 **Big Purple Dripleaf** and **Small Purple Dripleaf** are glowing, mutated variants of standard dripleafs. Infused with extraterrestrial minerals, they generate exclusively within and around **Vibranium Meteorite** impact sites.
 
+<img width="200" height="200" alt="2026-09-12_13 55 50" src="https://github.com/user-attachments/assets/a0599bd8-0929-495f-baf3-d8184a2fff39" />
+
 ---
 
 ## Obtaining
