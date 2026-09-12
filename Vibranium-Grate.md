@@ -6,6 +6,10 @@
 
 ## Obtaining
 
+### Recipe
+
+<img width="885" height="885" alt="2026-09-11_19 20 44" src="https://github.com/user-attachments/assets/4ec87a9c-03c0-4dc0-b11f-a10675d9631b" />
+
 ### Breaking
 Requires a diamond Pickaxe to harvest.
 
