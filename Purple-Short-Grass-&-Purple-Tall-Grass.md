@@ -1,5 +1,7 @@
 **Purple Short Grass** and **Purple Tall Grass** are vibrant flora variants native to vibranium-infused soil. They replace standard green foliage in vibranium biomes, adding a deep violet accent to the landscape.
 
+<img width="200" height="200" alt="2026-09-12_13 55 43" src="https://github.com/user-attachments/assets/a643daa3-e5ad-43b6-81c4-15215100aa8f" />
+
 ---
 
 ## Obtaining
