@@ -13,11 +13,11 @@ Vibranium Dirt can be mined using any tool with **silk touch**, though a shovel 
 
 ## Behavior & Interactions
 
-### Relationship with Grass Block
-Over time, when exposed to light and adjacent to a Vibranium Grass Block, Vibranium Dirt undergoes random ticks and naturally transforms into **Vibranium Grass Block**. 
+### Grass Block
+Over time, when exposed to light and adjacent to a [**Vibranium Grass Block**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Grass-Block), Vibranium Dirt undergoes random ticks and naturally transforms into **Vibranium Grass Block**. 
 
-### Relationship with Farmland
-Using a hoe on Vibranium Dirt converts it into **Vibranium Farmland**. Due to the active residual vibranium particles trapped inside the soil, crops planted on this farmland—or adjacent to Vibranium Dirt—experience accelerated growth through its ambient fertilizing effect.
+### Farmland
+Using a hoe on Vibranium Dirt converts it into [**Vibranium Farmland**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Farmland). Due to the active residual vibranium particles trapped inside the soil, crops planted on this farmland—or adjacent to Vibranium Dirt—experience accelerated growth through its ambient fertilizing effect.
 
 ---
 
