@@ -20,6 +20,8 @@ When cooked in a Furnace or Blast Furnace, Black Gravel undergoes a thermal reac
 | :--- | :--- | :--- |
 | Black Gravel | Smelting | Vibranium Glass |
 
+---
+
 ## Block Data
 
 | Block | Black Gravel |
