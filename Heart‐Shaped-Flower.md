@@ -37,6 +37,5 @@ When harvested and consumed directly as food, the **Heart-Shaped Herb** found wh
 | Block / Item | Heart-Shaped Herb Flower |
 | :--- | :--- |
 | **ID** | `vibranium:heart_shaped_herb_flower` |
-| **Base Properties** | Red Tulip |
 | **Light Level** | 2 |
 | **Required Soil** | Vibranium Grass Block |
