@@ -24,7 +24,7 @@ Natural blocks encompass all raw minerals, ground types, vegetation, and flora g
 * **Purple Moss Block** (`vibranium:purple_moss_block`)
 * **Purple Moss Carpet** (`vibranium:purple_moss_carpet`)
 
-### Azalea Leaves & Bushes
+### Purple Azalea
 The purple azalea ecosystem includes multiple color variants:
 * **Purple Azalea Leaves**: Violet (`vibranium:purple_azalea_leaves_violet`), Dark Blue (`vibranium:purple_azalea_leaves_dark_blue`), Cyan (`vibranium:purple_azalea_leaves_cyan`)
 * **Flowering Purple Azalea Leaves**: Violet, Dark Blue, Cyan variants
