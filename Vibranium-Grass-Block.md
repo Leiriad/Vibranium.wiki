@@ -10,7 +10,7 @@ Vibranium Grass Block can be mined using any tool with **silk-touch**, though a 
 
 ---
 
-## Behavior & Spreading
+## Behavior, Spreading & Interactions
 
 ### Survival Requirements
 Vibranium Grass Block requires proper conditions to survive. It will decay and turn back into **Vibranium Dirt** if:
@@ -27,6 +27,9 @@ When receiving sufficient light or when Bone Meal is applied:
 * It continuously attempts to grow compatible plants from the `#vibranium:vibranium_vegetation` block tag above itself.
 * Special flowers, such as the **Heart-Shaped Herb**, have a small chance to spawn during this process.
 * It exerts an active fertilizing effect on crops planted on or near it, boosting growth rates.
+
+### Farmland
+Using a hoe on Vibranium Grass Block converts it into [**Vibranium Farmland**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Farmland). Due to the active residual vibranium particles trapped inside the soil, crops planted on this farmland—or adjacent to Vibranium Dirt—experience accelerated growth through its ambient fertilizing effect.
 
 ## Block Data
 
