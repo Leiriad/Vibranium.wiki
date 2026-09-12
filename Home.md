@@ -31,5 +31,6 @@ Vibranium runs seamlessly across both major mod loaders for Minecraft 1.21.1:
 Compatible items/recipes with :
 - Tough As Nails 
 - Homeostatic
+- Patbox Brewery
 
 *Note: All core logic, blocks, and items are unified across platforms using the Architectury abstraction framework.*
