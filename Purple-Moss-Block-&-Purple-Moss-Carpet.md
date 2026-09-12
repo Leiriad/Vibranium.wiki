@@ -28,6 +28,5 @@ Two **Purple Moss Blocks** placed horizontally in a crafting grid yield three **
 | Block | Purple Moss Block | Purple Moss Carpet |
 | :--- | :--- | :--- |
 | **ID** | `vibranium:purple_moss_block` | `vibranium:purple_moss_carpet` |
-| **Generation** | Meteorites only | Meteorites only |
 | **Tool** | Hoe (recommended) | Any tool / Hand |
 | **Drops** | Purple Moss Block | Purple Moss Carpet |
