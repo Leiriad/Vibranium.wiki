@@ -6,6 +6,12 @@
 
 ## Obtaining
 
+### Recipes
+
+<img width="400" height="400" alt="2026-09-12_16 59 51" src="https://github.com/user-attachments/assets/484c2204-c724-4079-b4db-23b3119f711f" />
+
+<img width="400" height="400" alt="2026-09-12_16 59 56" src="https://github.com/user-attachments/assets/cd35a16d-8e0c-4832-8ee0-bc4eaf2e53cc" />
+
 ### Breaking
 Both barriers require a **Diamond Pickaxe** or above to be harvested.
 
