@@ -17,6 +17,8 @@ Black Clay can be harvested with any tool, but a shovel yields the fastest resul
 * **Black Clay Bricks:** Cooking Black Clay Balls in a furnace produces **Black Clay Bricks**, which can then be used to craft sturdy black brick blocks for building.
 * **Reconstruction:** Four Black Clay Balls can be crafted together in a grid to recreate a solid Black Clay block.
 
+---
+
 ## Block Data
 
 | Block | Black Clay |
