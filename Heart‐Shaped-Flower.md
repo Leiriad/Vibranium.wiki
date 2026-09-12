@@ -38,4 +38,5 @@ When harvested and consumed directly as food, the **Heart-Shaped Herb** found wh
 | :--- | :--- |
 | **ID** | `vibranium:heart_shaped_herb_flower` |
 | **Light Level** | 2 |
+| **Drops** | Heart-Shaped Herb |
 | **Required Soil** | Vibranium Grass Block |
