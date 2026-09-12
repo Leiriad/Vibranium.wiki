@@ -18,7 +18,7 @@ Natural blocks encompass all raw minerals, ground types, vegetation, and flora g
 ## 🌿 Vegetation & Moss
 
 ### Flowers, Grasses & Moss
-* **Heart-Shaped Herb Flower** (`vibranium:heart_shaped_herb_flower`)
+* [Heart‐Shaped-Flower](https://github.com/Leiriad/Vibranium/wiki/Heart‐Shaped-Flower)
 * **Purple Short Grass** (`vibranium:purple_short_grass`)
 * **Purple Tall Grass** (`vibranium:purple_tall_grass`)
 * **Purple Moss Block** (`vibranium:purple_moss_block`)
