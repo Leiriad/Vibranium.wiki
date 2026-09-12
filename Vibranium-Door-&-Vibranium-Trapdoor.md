@@ -6,6 +6,11 @@
 
 ## Obtaining
 
+### Recipe
+
+<img width="400" height="400" alt="2026-09-11_19 20 48" src="https://github.com/user-attachments/assets/4897323d-b30e-4844-8738-df82c6e9e04b" />
+<img width="400" height="400" alt="2026-09-11_19 20 50" src="https://github.com/user-attachments/assets/31684d4e-b95d-4f75-8150-441ce06cae9b" />
+
 ### Breaking
 Must be mined with a Diamond Pickaxe or better.
 
