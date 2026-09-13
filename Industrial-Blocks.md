@@ -4,7 +4,7 @@ Industrial blocks cover reactor machinery, electrical power transmission, fluid 
 
 ## ⚛️ Reactor & Power Machinery
 
-These functional blocks form the infrastructure for nuclear and high-tech reactor systems:
+These functional blocks form the infrastructure for nuclear and high-tech 3x3x3 blocks reactor systems:
 
 * **Reactor Core** (`vibranium:reactor_core`) – Core component for reactor systems.
 * **Reactor Control Panel** (`vibranium:reactor_control_panel`) – Control interface block.
