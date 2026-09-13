@@ -9,8 +9,8 @@ These functional blocks form the infrastructure for nuclear and high-tech 3x3x3 
 <img width="573" height="301" alt="2026-09-11_19 40 36_resized" src="https://github.com/user-attachments/assets/7f4d7f97-47eb-4416-987f-d6f4545296ff" />
 
 
-* **Reactor Core** (`vibranium:reactor_core`) – Core component for reactor systems.
-* **Reactor Control Panel** (`vibranium:reactor_control_panel`) – Control interface block.
+* [**Reactor Core**](https://github.com/Leiriad/Vibranium/wiki/Reactor-Core) – Core component for reactor systems.
+* [**Reactor Control Panel**](https://github.com/Leiriad/Vibranium/wiki/Reactor-Control-Panel) – Control interface block.
 * **Reactor Hatch** (`vibranium:reactor_hatch`) – Fuel/access hatch.
 * **Reactor Pump** (`vibranium:reactor_pump`) – Coolant and fluid circulation block.
 * **Reactor Outlet** (`vibranium:reactor_outlet`) – Output portal for reactor fluids/energy.
