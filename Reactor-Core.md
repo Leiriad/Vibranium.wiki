@@ -18,7 +18,7 @@ The Reactor Core requires a **Diamond Pickaxe** or above to harvest.
 
 ## Multi-block Structure Requirement
 
-<img width="1920/4" height="1009/4" alt="2026-09-13_16 46 25" src="https://github.com/user-attachments/assets/41d8a801-a9d8-41a9-86d5-2b654e2757c6" />
+<img width="480" height="252" alt="2026-09-13_16 46 25" src="https://github.com/user-attachments/assets/41d8a801-a9d8-41a9-86d5-2b654e2757c6" />
 
 For the Reactor Core to operate safely, it must be enclosed at the center of a **3×3×3 multi-block structure**:
 * **Center (1x):** Reactor Core.
