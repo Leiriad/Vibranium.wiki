@@ -9,6 +9,7 @@ The configuration file allows customizing structure distribution and density ind
 ### Locate
 
 Metorites are Stuctures, you can find them with the `locate structure command`. The `locate biome` one is available because meteorites use an internal biome, but doesn't work when looking for meteorites. 
+Because placement requires specific parameters, sometimes generation fails, but the coordinates remains. If you can't find any mateorite on your location, try looking for another one or changing your generation parameters.
 
 ### Placement Parameters
 
