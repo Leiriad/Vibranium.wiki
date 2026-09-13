@@ -2,26 +2,13 @@ The **Vibranium** mod features a custom generation system that places Vibranium 
 
 ---
 
-## ☄️ Meteorite Generation & Anchoring Algorithm
-
-When a meteorite structure attempts to generate within a chunk, it executes a two-stage terrain height evaluation and solid anchoring check:
-
-### Height & Surface Detection
-* **Surface Target**: The structure compares the land surface height (`MOTION_BLOCKING_NO_LEAVES`) and the ocean floor height (`OCEAN_FLOOR_WG`).
-* **Underwater Safety**: If underwater (depth difference $> 4$ blocks), the meteorite generates **2 blocks above the ocean floor** to prevent sand submersion.
-* **Surface vs Underground**: Meteorites generate partially buried into the terrain surface or embedded deep underground above a bedrock safety buffer (`MinY + 12 + radius`).
-
-### Terrain Anchoring Check
-To prevent meteorites from spawning floating in large air pockets (such as Lush Caves or massive ravines), the structure checks solid block contact:
-* **Vertical Check**: Verifies if the top or bottom shell touches a solid block.
-* **Horizontal Check**: Verifies cardinal wall contact along the structure perimeter ($X$ and $Z$ directions at $80\%$ radius).
-* **Validation**: If no solid terrain contact is found, structure generation is safely cancelled for that chunk.
-
----
-
-## ⚙️ Configuration File Structure
+## ☄️ Meteorite Generation
 
 The configuration file allows customizing structure distribution and density independently for each dimension using a `minecraft:random_spread` placement type.
+
+### Locate
+
+Metorites are Stuctures, you can find them with the `locate structure command`. The `locate biome` one is available because meteorites use an internal biome, but doesn't work when looking for meteorites. 
 
 ### Placement Parameters
 
