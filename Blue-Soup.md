@@ -5,6 +5,10 @@
 ---
 ## Obtaining
 
+### Recipe
+
+<img width="400" height="400" alt="2026-09-15_18 17 30" src="https://github.com/user-attachments/assets/6eec47b6-a9ed-4588-8ba1-bda5f48a6dfd" />
+
 ---
 
 ## Behavior & Effects
