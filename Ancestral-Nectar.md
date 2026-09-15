@@ -5,6 +5,14 @@ Deeply tied to Wakandan traditions and royal heritage, it serves as the spiritua
 
 ---
 
+## Obtaining
+
+### Recipe
+
+<img width="400" height="400" alt="2026-09-15_18 17 36" src="https://github.com/user-attachments/assets/b312da04-5596-47e9-a5ac-0c6522f60144" />
+
+---
+
 ## Consumable Effects & Buffs
 
 Upon drinking Ancestral Nectar, the user is bestowed with powerful status effects lasting **2 hours and 20 minutes**:
