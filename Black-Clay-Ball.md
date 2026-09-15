@@ -17,7 +17,7 @@ Breaking a **Black Clay** block without the Silk Touch enchantment yields **4 Bl
 * **Smelting:** Cooking a Black Clay Ball in a standard furnace produces a **Black Brick**.
 * **Reconstruction:** 4 Black Clay Balls can be crafted back into a **Black Clay** block in a 2×2 crafting grid.
 
-<img width="200" height="200" alt="2026-09-15_18 14 11" src="https://github.com/user-attachments/assets/c473fccf-ee06-4baa-a4cc-9af03c82a05c" />
+<img width="400" height="400" alt="2026-09-15_18 14 11" src="https://github.com/user-attachments/assets/c473fccf-ee06-4baa-a4cc-9af03c82a05c" />
 
 ---
 
