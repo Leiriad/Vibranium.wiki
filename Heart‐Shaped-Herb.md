@@ -12,8 +12,8 @@ The Heart-Shaped Herb item is gathered by harvesting mature **Heart-Shaped Herb 
 ---
 
 ## Usage
-
-**Ritual:** Used as a primary ingredient in brewing the Ancestral Nectar used to give the Black Panther their power.
+* **Food:** Heart Shaped Herb is poisonous until prepared cautiously. 
+* **Ritual:** Used as a primary ingredient in brewing the Ancestral Nectar used to give the Black Panther their power.
 
 ---
 
