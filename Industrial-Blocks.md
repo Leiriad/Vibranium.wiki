@@ -14,7 +14,7 @@ These functional blocks form the infrastructure for nuclear and high-tech 3x3x3 
 * [**Reactor Hatch**](https://github.com/Leiriad/Vibranium/wiki/Reactor-Hatch) – Fuel/access hatch.
 * [**Fluid Tank**](https://github.com/Leiriad/Vibranium/wiki/Fluid-Tank) – High-capacity fluid containment block.
 * [**Reactor Pump**](https://github.com/Leiriad/Vibranium/wiki/Reactor-Pump) – Coolant and fluid circulation block.
-* **Reactor Outlet** (`vibranium:reactor_outlet`) – Output portal for reactor fluids/energy.
+* [**Reactor Outlet**](https://github.com/Leiriad/Vibranium/wiki/Reactor-Outlet) – Output portal for reactor fluids/energy.
 
 ---
 
