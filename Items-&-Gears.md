@@ -5,7 +5,7 @@ This page lists all crafting ingredients, food and drink items, combat equipment
 
 ## 🧪 Ingredients & Materials
 
-* **Vibranium Dust** (`vibranium:vibranium_dust`) - Crushed raw ore used in advanced crafting and processing. 
+* [**Vibranium Dust**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Dust) - Crushed raw ore used in advanced crafting and processing. 
 * **Vibranium Ingot** (`vibranium:vibranium_ingot`) - Refined metal ingot used for equipment and structural blocks.
 * **Depleted Vibranium Ingot** (`vibranium:depleted_vibranium_ingot`) - Discharged ingot variant post-energy extraction. 
 * **Black Clay Ball** (`vibranium:black_clay_ball`) - Harvested from Black Clay blocks. 
@@ -18,7 +18,7 @@ This page lists all crafting ingredients, food and drink items, combat equipment
 
 * **Blue Soup** (`vibranium:blue_soup`) – Nutritious prepared dish.
 * **Ancestral Nectar** (`vibranium:ancestral_nectar`) – Sacred consumable imbued with spiritual energy.
-* **Blue Berry Spirit** (`vibranium:blue_berry_spirit`) – Distilled alcohol beverage crafted from Blue Glow Berries (includes custom translation tooltip).
+* **Blue Berry Spirit** (`vibranium:blue_berry_spirit`) – Distilled alcohol beverage crafted from Blue Glow Berries (PatBox Brewery).
 * **Hot Water Bucket** (`vibranium:hot_water_bucket`) – Bucket carrying heated water liquid.
 
 ---
