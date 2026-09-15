@@ -7,6 +7,7 @@
 
 ### Brewing
 
+<img width="400" height="400" alt="2026-09-11_19 22 08" src="https://github.com/user-attachments/assets/d5fe7e25-4f40-4789-8a5d-0ff5dc725fad" />
 
 ## Consumable Effects
 
