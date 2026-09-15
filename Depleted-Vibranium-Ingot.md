@@ -9,7 +9,7 @@ The **Depleted Vibranium Ingot** is a refined metallic alloy obtained by smeltin
 ### Smelting
 Depleted Vibranium Ingots are crafted by smelting raw **Vibranium Dust** using any standard fuel-based furnace or blast furnace.
 
-<img width="870" height="870" alt="2026-09-15_18 14 58" src="https://github.com/user-attachments/assets/57d64d49-94bf-4a91-adec-4591a69db286" />
+<img width="400" height="400" alt="2026-09-15_18 14 58" src="https://github.com/user-attachments/assets/57d64d49-94bf-4a91-adec-4591a69db286" />
 
 | Input Material | Equipment | Output | Cooking Time | Experience |
 | :--- | :--- | :--- | :--- | :--- |
