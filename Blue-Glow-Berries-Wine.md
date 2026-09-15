@@ -1,4 +1,4 @@
-**Blue Berry Wine** is a fermented alcoholic beverage crafted from Blue Glow Berries by aging them inside PatBox Brewery's Barrels. 
+**Blue Glow Berries Wine** is a fermented alcoholic beverage crafted from Blue Glow Berries by aging them inside PatBox Brewery's Barrels. 
 
 ---
 
