@@ -1,5 +1,7 @@
 **Blue Soup** is a highly nutritious, prepared dish served in a bowl. In addition to completely restoring a player's hunger bar, it acts as a powerful purifying agent by cleansing harmful status effects upon consumption.
 
+<img width="200" height="200" alt="blue_soup" src="https://github.com/user-attachments/assets/554ea421-f2a2-42cc-b432-cfac14134c52" />
+
 ---
 ## Obtaining
 
