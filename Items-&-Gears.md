@@ -17,7 +17,7 @@ This page lists all crafting ingredients, food and drink items, combat equipment
 ## 🍲 Food, Drinks & Consumables
 
 * [**Blue Soup**](https://github.com/Leiriad/Vibranium/wiki/Blue-Soup) – Nutritious prepared dish.
-* **Ancestral Nectar** (`vibranium:ancestral_nectar`) – Sacred consumable imbued with spiritual energy.
+* [**Ancestral Nectar**](https://github.com/Leiriad/Vibranium/wiki/Ancestral-Nectar) – Sacred consumable imbued with spiritual energy.
 * [**Blue Berry Spirit**](https://github.com/Leiriad/Vibranium/wiki/Blue-Berry-Spirit) – Distilled alcohol beverage crafted from Blue Glow Berries.
 * [**Blue Berry Wine**](https://github.com/Leiriad/Vibranium/wiki/Blue-Berry-Wine) – Brewed alcohol beverage crafted from Blue Glow Berries in **PatBox Brewery's Barrel**.
 * [**Hot Water Bucket**](https://github.com/Leiriad/Vibranium/wiki/Hot-Water-Bucket) – Bucket carrying heated water liquid.
