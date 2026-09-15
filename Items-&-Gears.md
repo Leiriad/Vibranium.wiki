@@ -19,6 +19,7 @@ This page lists all crafting ingredients, food and drink items, combat equipment
 * **Blue Soup** (`vibranium:blue_soup`) – Nutritious prepared dish.
 * **Ancestral Nectar** (`vibranium:ancestral_nectar`) – Sacred consumable imbued with spiritual energy.
 * **Blue Berry Spirit** (`vibranium:blue_berry_spirit`) – Distilled alcohol beverage crafted from Blue Glow Berries (PatBox Brewery).
+* **Blue Berry Wine** (`vibranium:blue_berry_spirit`) – Brewed alcohol beverage crafted from Blue Glow Berries in **PatBox Brewery's Barrel**.
 * **Hot Water Bucket** (`vibranium:hot_water_bucket`) – Bucket carrying heated water liquid.
 
 ---
