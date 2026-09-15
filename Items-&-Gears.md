@@ -28,12 +28,10 @@ This page lists all crafting ingredients, food and drink items, combat equipment
 ### Combat Equipment
 * **Vibranium Sword** (`vibranium:vibranium_sword`) – High-tier melee blade.
 * **Vibranium Spear** (`vibranium:vibranium_spear`) – Specialized reach/thrusting weapon.
+* **Black Panther Armor** – The iconic Wakandian armor.
 
 ### Tools & Utensils
 * **Vibranium Pickaxe** (`vibranium:vibranium_pickaxe`)
 * **Vibranium Axe** (`vibranium:vibranium_axe`)
 * **Vibranium Shovel** (`vibranium:vibranium_shovel`)
 * **Vibranium Hoe** (`vibranium:vibranium_hoe`)
-
-### Colored Electric Wires
-* **Colored Electric Wire Items** (`vibranium:<color>_electric_wire`)
