@@ -8,7 +8,7 @@ This page lists all crafting ingredients, food and drink items, combat equipment
 * [**Vibranium Dust**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Dust) - Crushed raw ore used in advanced crafting and processing. 
 * [**Vibranium Ingot**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Ingot) - Refined metal ingot used for equipment and structural blocks.
 * [**Depleted Vibranium Ingot**](https://github.com/Leiriad/Vibranium/wiki/Depleted-Vibranium-Ingot) - Discharged ingot variant post-energy extraction. 
-* **Black Clay Ball** (`vibranium:black_clay_ball`) - Harvested from Black Clay blocks. 
+* [**Black Clay Ball**](https://github.com/Leiriad/Vibranium/wiki/Black-Clay-Ball) - Harvested from Black Clay blocks. 
 * **Black Brick** (`vibranium:black_brick`) - Smelted black clay item used to craft Black Bricks masonry. 
 * **Heart-Shaped Herb** (`vibranium:heart_shaped_herb`) - Sacred Wakandan plant harvested from Heart-Shaped Herb Flowers. 
 
