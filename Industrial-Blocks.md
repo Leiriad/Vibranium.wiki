@@ -23,4 +23,4 @@ These functional blocks form the infrastructure for nuclear and high-tech 3x3x3 
 * [**Electric Wire**](https://github.com/Leiriad/Vibranium/wiki/Electric-Wires) – High-voltage power transmission lines available in all 16 Minecraft dye colors.
 * [**Kill Switch**](https://github.com/Leiriad/Vibranium/wiki/Kill-Switch) – Redstone circuit interruption switch.
 * [**Flat Electric Lamp**](https://github.com/Leiriad/Vibranium/wiki/Flat-Lamp) – Compact, high-efficiency illumination block.
-* **Electric Heater** (`vibranium:electric_heater`) – Powered thermal generator block.
+* [**Electric Heater**](https://github.com/Leiriad/Vibranium/wiki/Electric-Heater) – Powered thermal generator block.
