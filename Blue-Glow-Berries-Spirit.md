@@ -1,4 +1,4 @@
-**Blue Berry Spirit** is a potent distilled alcoholic drink crafted from Blue Glow Berries. It offers minimal sustenance while inducing strong intoxicating status effects.
+**Blue Glow Berry Spirit** is a potent distilled alcoholic drink crafted from Blue Glow Berries. It offers minimal sustenance while inducing strong intoxicating status effects.
 
 ---
 ## Obtaining
