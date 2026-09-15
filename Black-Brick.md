@@ -9,6 +9,8 @@ The **Black Brick** is a refined ceramic item produced by firing Black Clay Ball
 ### Smelting
 Black Bricks are crafted by smelting **Black Clay Balls** using any standard fuel-based furnace or blast furnace.
 
+<img width="400" height="400" alt="2026-09-15_18 15 03" src="https://github.com/user-attachments/assets/d5ce0760-a4a4-4c69-8498-2375233e691f" />
+
 | Input Material | Equipment | Output | Cooking Time | Experience |
 | :--- | :--- | :--- | :--- | :--- |
 | **Black Clay Ball** | Standard Furnace | **Black Brick** | 200 ticks (10s) | 0.1 XP |
