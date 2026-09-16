@@ -14,6 +14,8 @@ The **Vibranium Hoe** is a specialized farming implement designed for rapid land
 
 ### Recipe
 
+<img width="400" height="400" alt="2026-09-16_15 18 42" src="https://github.com/user-attachments/assets/f9ab1285-3ed6-4a46-9ca8-d6a501c7efdb" />
+
 ---
 
 ## Active & Passive Abilities
