@@ -33,6 +33,6 @@ This page lists all crafting ingredients, food and drink items, combat equipment
 
 ### Tools & Utensils
 * [**Vibranium Pickaxe**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Pickaxe)
-* **Vibranium Axe** (`vibranium:vibranium_axe`)
-* **Vibranium Shovel** (`vibranium:vibranium_shovel`)
-* **Vibranium Hoe** (`vibranium:vibranium_hoe`)
+* [**Vibranium Axe**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Axe)
+* [**Vibranium Shovel**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Shovel)
+* [**Vibranium Hoe**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Hoe)
