@@ -7,10 +7,11 @@ The **Vibranium Sword** is a high-tier weapon used by Wakandian soldiers and eng
 ## Abilities & Kinetic Discharge Mechanics
 
 ### Blocking Stance
-* **Right-Click/Use Action:** Holding right-click places the player in a blocking guard stance (utilizing standard shield / blocking animations).
+* Holding **Right-Click/Use** places the player in a **blocking guard stance**.
 
 ### On-Hit Kinetic Discharge
-* Attacking an enemy when the blade's charge meets or exceeds the discharge threshold triggers an explosive kinetic shockwave at the struck target's position.
+* Attacking an enemy when the blade's charge meets or exceeds the discharge threshold triggers an explosive kinetic shockwave at the struck target's position. Resets stored kinetic charge to zero following the explosion.
+
 * **Area Damage & Knockback:**
 
 | Property | Value |
@@ -19,7 +20,6 @@ The **Vibranium Sword** is a high-tier weapon used by Wakandian soldiers and eng
 | **Knockback Force** | 1.0 + (Charge / 50.0) |
 
 * **Bonus Damage**: Deals Charge × 0.25 area damage to all surrounding enemies, resetting target invulnerability frames briefly to ensure impact. 
-* Resets stored kinetic charge to zero following the explosion.
 
 ---
 
