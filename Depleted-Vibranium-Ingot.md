@@ -40,3 +40,4 @@ Depleted Vibranium Ingots are crafted by smelting raw **Vibranium Dust** using a
 | Item | Depleted Vibranium Ingot |
 | :--- | :--- |
 | **ID** | `vibranium:depleted_vibranium_ingot` |
+| **Max Stack** | 64 |
