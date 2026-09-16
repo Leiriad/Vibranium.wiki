@@ -4,6 +4,18 @@ The **Vibranium Spear** is an advanced melee and reach weapon with built-in kine
 
 ---
 
+## Obtaining
+
+### Ingredients
+
+ * The Vibranium Spear is made of Vibranium Ingots and Depleted Vibranium Ingots
+<img width="200" height="200" alt="vibraniuml_ingot" src="https://github.com/user-attachments/assets/e7432961-0a0d-4bf5-866a-7607ad3f3daa" />
+<img width="200" height="200" alt="depleted_vibranium_ingot" src="https://github.com/user-attachments/assets/caaaffb7-aa8b-4bca-ae17-13b30e25cb5e" />
+
+### Recipe
+
+---
+
 ## Combat & Kinetic Discharge Mechanics
 
 ### Focused Shockwave Release
