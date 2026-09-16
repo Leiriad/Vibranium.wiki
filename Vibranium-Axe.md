@@ -14,6 +14,8 @@ The **Vibranium Axe** is a versatile lumbering tool and combat weapon. It absorb
 
 ### Recipe
 
+<img width="400" height="400" alt="2026-09-16_15 18 46" src="https://github.com/user-attachments/assets/cb054810-fce3-4246-8186-6d14472d2a18" />
+
 ---
 
 ## Active & Passive Abilities
