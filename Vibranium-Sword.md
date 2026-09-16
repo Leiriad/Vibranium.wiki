@@ -28,7 +28,7 @@ The **Vibranium Sword** is a high-tier weapon used by Wakandian soldiers and eng
 | Property | Value |
 | :--- | :--- |
 | **ID** | `vibranium:vibranium_sword` |
-| **Max Stacks ** | 1 |
+| **Max Stack** | 1 |
 | **Base Attack Damage** | +6.0 (Total 9.0) |
 | **Attack Speed** | -2.2 (1.8 speed)] |
 | **Knockback Resistance** | +25% (Passive when held in main hand) |
