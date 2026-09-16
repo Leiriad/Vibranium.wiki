@@ -14,6 +14,8 @@ The **Vibranium Sword** is a high-tier weapon used by Wakandian soldiers and eng
 
 ### Recipe
 
+<img width="400" height="400" alt="2026-09-16_15 18 56" src="https://github.com/user-attachments/assets/00fdf987-2561-4d8c-a9ad-038b73afa8ef" />
+
 ---
 
 ## Abilities & Kinetic Discharge Mechanics
