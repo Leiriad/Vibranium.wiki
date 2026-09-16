@@ -22,3 +22,11 @@ The standard smelting process yields only a depleted version of the metal. To pr
 | **Smelting Method** | Standard Furnace | Reactor Super-Heated Furnace (1200°C) |
 | **Energy State** | Inert / Discharged | Fully Charged / Activated |
 | **Primary Use** | Basic structural components | Advanced tech, energy systems & high-tier gear |
+
+---
+
+## Item Data
+
+| Item | Vibranium Ingot |
+| :--- | :--- |
+| **ID** | `vibranium:vibranium_ingot` |
