@@ -17,7 +17,7 @@ Upon drinking Blue Berry Spirit, the player gets very drunk.
 
 | Property | Value |
 | :--- | :--- |
-| **ID** | `vibranium:blue_berry_spirit` |
+| **ID** | `vibranium:blue_berries_spirit` |
 | **Max Stack** | 16 |
 | **Consumption Time** | 1.6 seconds |
 | **Nutrition** | 2 points (1 haunch) |
