@@ -14,6 +14,8 @@ The **Vibranium Pickaxe** is an advanced mining tool that stores kinetic energy 
 
 ### Recipe
 
+<img width="400" height="400" alt="2026-09-16_15 18 38" src="https://github.com/user-attachments/assets/a446e106-8645-482d-bb76-306314a0f954" />
+
 ---
 
 ## Active & Passive Abilities
