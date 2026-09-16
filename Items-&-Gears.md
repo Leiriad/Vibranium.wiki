@@ -32,7 +32,7 @@ This page lists all crafting ingredients, food and drink items, combat equipment
 * [**Vibranium Spear**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Spear) – Specialized reach/thrusting weapon.
 
 ### Tools & Utensils
-* **Vibranium Pickaxe** (`vibranium:vibranium_pickaxe`)
+* [**Vibranium Pickaxe**](https://github.com/Leiriad/Vibranium/wiki/Vibranium-Pickaxe)
 * **Vibranium Axe** (`vibranium:vibranium_axe`)
 * **Vibranium Shovel** (`vibranium:vibranium_shovel`)
 * **Vibranium Hoe** (`vibranium:vibranium_hoe`)
