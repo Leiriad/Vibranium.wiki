@@ -14,7 +14,7 @@
 
 | Property | Value |
 | :--- | :--- |
-| **ID** | `vibranium:blue_berry_spirit` |
+| **ID** | `vibranium:blue_berries_wine` |
 | **Fermentation Method** | PatBox Brewery's Barrel |
 | **Base Ingredient** | Blue Glow Berries |
 | **Max Stack** | 16 |
