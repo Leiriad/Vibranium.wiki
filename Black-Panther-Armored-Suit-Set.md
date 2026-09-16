@@ -19,6 +19,8 @@ Made of vibranium woven with tactical fabric, the suit offers high protection in
 | **Knockback Resistance** | +25% per piece (+100% full set immunity) |
 | **Repair Ingredient** | Vibranium Ingot |
 
+---
+
 ## Obtaining
 
 ### Ingredients
@@ -27,6 +29,13 @@ Made of vibranium woven with tactical fabric, the suit offers high protection in
 <img width="200" height="200" alt="vibraniuml_ingot" src="https://github.com/user-attachments/assets/e7432961-0a0d-4bf5-866a-7607ad3f3daa" />
 
 ### Recipes
+
+<img width="305" height="152" alt="2026-09-16_15 18 05" src="https://github.com/user-attachments/assets/b8aedb5a-6086-442d-a12f-636df3a40597" />
+<img width="304" height="152" alt="2026-09-16_15 18 16" src="https://github.com/user-attachments/assets/c2f64f43-7d21-4269-91f3-4cb9d5fc0144" />
+<img width="304" height="152" alt="2026-09-16_15 18 22" src="https://github.com/user-attachments/assets/b8a17962-9c21-4e7c-93e0-d59091c3cdc9" />
+<img width="308" height="154" alt="2026-09-16_15 18 29" src="https://github.com/user-attachments/assets/8165d251-92e8-4585-aed6-00893eca3754" />
+
+---
 
 ## Technical Overview
 
