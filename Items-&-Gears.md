@@ -27,9 +27,9 @@ This page lists all crafting ingredients, food and drink items, combat equipment
 ## ⚔️ Tools, Combat & Utility
 
 ### Combat Equipment
+* [**Black Panther Armor**](https://github.com/Leiriad/Vibranium/wiki/Black-Panther-Armor-Set) – The iconic Wakandian armor.
 * **Vibranium Sword** (`vibranium:vibranium_sword`) – High-tier melee blade.
 * **Vibranium Spear** (`vibranium:vibranium_spear`) – Specialized reach/thrusting weapon.
-* **Black Panther Armor** – The iconic Wakandian armor.
 
 ### Tools & Utensils
 * **Vibranium Pickaxe** (`vibranium:vibranium_pickaxe`)
