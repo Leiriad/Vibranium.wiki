@@ -26,6 +26,6 @@ Vibranium Dust can be processed in two distinct ways depending on the heat sourc
 
 ## Item Data
 
-| Block | Depleted Vibranium Block |
+| Item | Vibranium Dust |
 | :--- | :--- |
 | **ID** | `vibranium:vibranium_dust` |
