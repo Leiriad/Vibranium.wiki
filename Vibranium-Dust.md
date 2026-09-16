@@ -22,3 +22,10 @@ Vibranium Dust can be processed in two distinct ways depending on the heat sourc
 | **Standard Furnace** | Standard heat | **Depleted Vibranium Ingot** | 200 ticks (10s) | 0.7 XP |
 | **Reactor Super-Heated Furnace** | Boosted to 1200°C | **Vibranium Ingot** | — | — |
 
+---
+
+## Item Data
+
+| Block | Depleted Vibranium Block |
+| :--- | :--- |
+| **ID** | `vibranium:vibranium_dust` |
