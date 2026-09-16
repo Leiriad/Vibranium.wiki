@@ -29,3 +29,4 @@ Vibranium Dust can be processed in two distinct ways depending on the heat sourc
 | Item | Vibranium Dust |
 | :--- | :--- |
 | **ID** | `vibranium:vibranium_dust` |
+| **Max Stack** | 64 |
