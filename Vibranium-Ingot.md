@@ -30,3 +30,4 @@ The standard smelting process yields only a depleted version of the metal. To pr
 | Item | Vibranium Ingot |
 | :--- | :--- |
 | **ID** | `vibranium:vibranium_ingot` |
+| **Max Stack** | 64 |
