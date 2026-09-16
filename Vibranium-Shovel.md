@@ -14,6 +14,8 @@ The **Vibranium Shovel** is designed for high-speed terraforming and surface fla
 
 ### Recipe
 
+<img width="871" height="871" alt="2026-09-16_15 18 36" src="https://github.com/user-attachments/assets/61040a6d-4321-4ad2-bb4c-a19c8ee97326" />
+
 ---
 
 ## Active & Passive Abilities
