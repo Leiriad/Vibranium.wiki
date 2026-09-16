@@ -21,3 +21,12 @@ Black Bricks are crafted by smelting **Black Clay Balls** using any standard fue
 
 ### Crafting
 * **Black Bricks Block:** 4 Black Bricks crafted in a 2×2 arrangement yield a **Black Bricks** block for structural construction.
+
+---
+
+## Item Data
+
+| Property | Value |
+| :--- | :--- |
+| **ID** | `vibranium:black_brick` |
+| **Max Stack** | 64 |
