@@ -32,3 +32,11 @@ Depleted Vibranium Ingots are crafted by smelting raw **Vibranium Dust** using a
 | **Acoustic Properties** | High Sound Absorption | None |
 | **Energy Level** | Inert | Fully Activated |
 | **Primary Use** | Structural frames, dampeners & base components | Advanced tech, kinetic weapons & high-tier gear |
+
+---
+
+## Item Data
+
+| Item | Depleted Vibranium Ingot |
+| :--- | :--- |
+| **ID** | `vibranium:depleted_vibranium_ingot` |
