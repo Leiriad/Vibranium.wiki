@@ -33,3 +33,4 @@ The **Vibranium Sword** is a high-tier weapon used by Wakandian soldiers and eng
 | **Attack Speed** | -2.2 (1.8 speed)] |
 | **Knockback Resistance** | +25% (Passive when held in main hand) |
 | **Enchantability** | 22 |
+| **Durability** | 2500 |
