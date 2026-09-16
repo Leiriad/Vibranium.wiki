@@ -14,6 +14,8 @@ The **Vibranium Spear** is an advanced melee and reach weapon with built-in kine
 
 ### Recipe
 
+<img width="400" height="400" alt="2026-09-16_15 18 51" src="https://github.com/user-attachments/assets/a6368b9b-87b5-4940-aedf-287914d8acb9" />
+
 ---
 
 ## Combat & Kinetic Discharge Mechanics
