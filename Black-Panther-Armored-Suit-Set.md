@@ -19,6 +19,15 @@ Made of vibranium woven with tactical fabric, the suit offers high protection in
 | **Knockback Resistance** | +25% per piece (+100% full set immunity) |
 | **Repair Ingredient** | Vibranium Ingot |
 
+## Obtaining
+
+### Ingredients
+
+ * The Black Panther Armored Suit is made of Vibranium Ingots
+<img width="200" height="200" alt="vibraniuml_ingot" src="https://github.com/user-attachments/assets/e7432961-0a0d-4bf5-866a-7607ad3f3daa" />
+
+### Recipes
+
 ## Technical Overview
 
 Each piece of the armor features base durability, enchantability, and unique attributes:
